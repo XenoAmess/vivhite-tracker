@@ -155,7 +155,7 @@ dependencies {
     implementation("androidx.work:work-runtime-ktx:2.12.0")
     implementation("org.jsoup:jsoup:1.24.1")
     // 长宣传图的直播间二维码（纯 JVM，QR 矩阵可单测）
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
     // 增量更新打补丁（ApkDiffPatch 的 Android JNI 库，libapkpatch.so 已打入 jniLibs 4 ABI）
     // jbsdiff（io.sigpipe）已随稳定版/beta 双通道切 ApkDiffPatch 后移除
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
